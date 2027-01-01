@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+musicbrainz_cache*.json
+MMD整理账本.json
+MMD整理进度.json
